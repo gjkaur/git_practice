@@ -1,9 +1,3 @@
-Perfect — since you want a **README file** that explains all Git commands, I’ll create a structured, Markdown-formatted document. This will serve as a **comprehensive Git reference** that you can drop into any repo or share on GitHub/LinkedIn.
-
-Here’s the content for `README.md`:
-
----
-
 # 📘 Git Commands – Complete Reference
 
 Git is a **distributed version control system** that helps developers track changes, collaborate, and maintain project history.
@@ -178,10 +172,9 @@ git bisect                   # Binary search for a bug
 * [Git Documentation](https://git-scm.com/docs)
 * [GitHub Training](https://training.github.com/)
 
----
 
-✅ This README consolidates **all Git commands** from the multiple cheat sheets you provided.
 
 ---
 
 Would you like me to also **generate this README as a polished PDF** (with sections, formatting, and examples) so you can share it directly as a one-pager guide?
+
